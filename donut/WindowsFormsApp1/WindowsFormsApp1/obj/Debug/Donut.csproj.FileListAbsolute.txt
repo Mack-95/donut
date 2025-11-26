@@ -1,0 +1,11 @@
+C:\projets\test\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\projets\test\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\projets\test\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\projets\test\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\Donut.csproj.AssemblyReference.cache
+C:\projets\test\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe.config
+C:\projets\test\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+C:\projets\test\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\projets\test\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\Donut.csproj.GenerateResource.cache
+C:\projets\test\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\Donut.csproj.CoreCompileInputs.cache
+C:\projets\test\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\projets\test\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
